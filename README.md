@@ -81,11 +81,11 @@
 
 ### ⚡ Recent GitHub Activity
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#5](https://github.com/froster02/expense-filer/pull/5) in [froster02/expense-filer](https://github.com/froster02/expense-filer)
-2. 💪 Opened PR [#5](https://github.com/froster02/expense-filer/pull/5) in [froster02/expense-filer](https://github.com/froster02/expense-filer)
-3. 🎉 Merged PR [#4](https://github.com/froster02/expense-filer/pull/4) in [froster02/expense-filer](https://github.com/froster02/expense-filer)
-4. 💪 Opened PR [#4](https://github.com/froster02/expense-filer/pull/4) in [froster02/expense-filer](https://github.com/froster02/expense-filer)
-5. 🎉 Merged PR [#3](https://github.com/froster02/expense-filer/pull/3) in [froster02/expense-filer](https://github.com/froster02/expense-filer)
+1. 🎉 Merged PR [#6](https://github.com/froster02/expense-filer/pull/6) in [froster02/expense-filer](https://github.com/froster02/expense-filer)
+2. 💪 Opened PR [#6](https://github.com/froster02/expense-filer/pull/6) in [froster02/expense-filer](https://github.com/froster02/expense-filer)
+3. 🎉 Merged PR [#5](https://github.com/froster02/expense-filer/pull/5) in [froster02/expense-filer](https://github.com/froster02/expense-filer)
+4. 💪 Opened PR [#5](https://github.com/froster02/expense-filer/pull/5) in [froster02/expense-filer](https://github.com/froster02/expense-filer)
+5. 🎉 Merged PR [#4](https://github.com/froster02/expense-filer/pull/4) in [froster02/expense-filer](https://github.com/froster02/expense-filer)
 <!--END_SECTION:activity-->
 
 ---
