@@ -1,4 +1,4 @@
-<h1 align="center">Namaste 🙏 ,  My name is Arush Naudiyal</h1>
+<h1 align="center">Namaste 🙏, I'm Arush Naudiyal</h1>
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?lines=Full+Stack+Developer;DSA+Enthusiast+(360%2B+LeetCode);Building+Scalable+Systems;Always+Learning+New+Tech&center=true&width=500&height=45">
 </p>
@@ -18,12 +18,11 @@
 
 ### About Me
 - 🔭 Currently working as a **Senior Software Engineer at HSBC**
-- 🌱 Currently diving into **Spring Boot**, **Java**, and **REST APIs**
+- 🌱 Currently learning **Spring Boot**, **Java**, and **REST APIs**
 - 👨‍💻 Always learning and exploring new technologies
 - 👯 **Looking to collaborate** on **open-source projects** and **development initiatives**
-- ⚡ Fun Fact: I believe **continuous learning** and **coding daily** is the key to growth!
+- ⚡ Fun fact: I believe **continuous learning** and **coding daily** are key to growth!
 - 📎 Resume: [View My Resume](https://drive.google.com/file/d/1-vqIcorBbtlWVnL0ZU9elieDNcNAAWgN/view?usp=sharing)
-- 💼 Portfolio: [Portfolio](https://froster02.github.io/portfolio/)
 
 ---
 
@@ -125,7 +124,7 @@
 ### 🌟 Projects
 - [**React textutility app**](https://github.com/froster02/reactJS)
 - [**Python movie recommendation app**](https://github.com/froster02/movies-recommendation-system)
-- [**Learning take CP**](https://github.com/froster02/DS_Algo)
+- [**Competitive programming and data structures**](https://github.com/froster02/DS_Algo)
 - [**LeetCode Galaxy**](https://github.com/froster02/leetcode-galaxy)
 - [**LeetCode Tracker**](https://github.com/froster02/leetcode-tracker)
 
