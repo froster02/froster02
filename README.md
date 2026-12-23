@@ -80,11 +80,11 @@
 
 ### ⚡ Recent GitHub Activity
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#6](https://github.com/froster02/expense-filer/pull/6) in [froster02/expense-filer](https://github.com/froster02/expense-filer)
-2. 💪 Opened PR [#6](https://github.com/froster02/expense-filer/pull/6) in [froster02/expense-filer](https://github.com/froster02/expense-filer)
-3. 🎉 Merged PR [#5](https://github.com/froster02/expense-filer/pull/5) in [froster02/expense-filer](https://github.com/froster02/expense-filer)
-4. 💪 Opened PR [#5](https://github.com/froster02/expense-filer/pull/5) in [froster02/expense-filer](https://github.com/froster02/expense-filer)
-5. 🎉 Merged PR [#4](https://github.com/froster02/expense-filer/pull/4) in [froster02/expense-filer](https://github.com/froster02/expense-filer)
+1. 🎉 Merged PR [#4](https://github.com/froster02/LeetcodeAgain/pull/4) in [froster02/LeetcodeAgain](https://github.com/froster02/LeetcodeAgain)
+2. 💪 Opened PR [#4](https://github.com/froster02/LeetcodeAgain/pull/4) in [froster02/LeetcodeAgain](https://github.com/froster02/LeetcodeAgain)
+3. 🚀 Published release [LeetcodeAgain 4.0.0](https://github.com/froster02/LeetcodeAgain/releases/tag/v4.0.0) in [froster02/LeetcodeAgain](https://github.com/froster02/LeetcodeAgain)
+4. 🎉 Merged PR [#6](https://github.com/froster02/expense-filer/pull/6) in [froster02/expense-filer](https://github.com/froster02/expense-filer)
+5. 💪 Opened PR [#6](https://github.com/froster02/expense-filer/pull/6) in [froster02/expense-filer](https://github.com/froster02/expense-filer)
 <!--END_SECTION:activity-->
 
 ---
