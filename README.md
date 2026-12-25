@@ -80,11 +80,11 @@
 
 ### ⚡ Recent GitHub Activity
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#6](https://github.com/froster02/LeetcodeAgain/pull/6) in [froster02/LeetcodeAgain](https://github.com/froster02/LeetcodeAgain)
-2. 🎉 Merged PR [#5](https://github.com/froster02/LeetcodeAgain/pull/5) in [froster02/LeetcodeAgain](https://github.com/froster02/LeetcodeAgain)
-3. 💪 Opened PR [#6](https://github.com/froster02/LeetcodeAgain/pull/6) in [froster02/LeetcodeAgain](https://github.com/froster02/LeetcodeAgain)
-4. 💪 Opened PR [#5](https://github.com/froster02/LeetcodeAgain/pull/5) in [froster02/LeetcodeAgain](https://github.com/froster02/LeetcodeAgain)
-5. 🎉 Merged PR [#4](https://github.com/froster02/LeetcodeAgain/pull/4) in [froster02/LeetcodeAgain](https://github.com/froster02/LeetcodeAgain)
+1. ℹ️ Assigned PR [#12](https://github.com/froster02/expense-filer/pull/12) in [froster02/expense-filer](https://github.com/froster02/expense-filer)
+2. 💪 Opened PR [#12](https://github.com/froster02/expense-filer/pull/12) in [froster02/expense-filer](https://github.com/froster02/expense-filer)
+3. 🎉 Merged PR [#11](https://github.com/froster02/expense-filer/pull/11) in [froster02/expense-filer](https://github.com/froster02/expense-filer)
+4. ℹ️ Assigned PR [#11](https://github.com/froster02/expense-filer/pull/11) in [froster02/expense-filer](https://github.com/froster02/expense-filer)
+5. 💪 Opened PR [#11](https://github.com/froster02/expense-filer/pull/11) in [froster02/expense-filer](https://github.com/froster02/expense-filer)
 <!--END_SECTION:activity-->
 
 ---
