@@ -80,11 +80,11 @@
 
 ### ⚡ Recent GitHub Activity
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#13](https://github.com/froster02/SurfSense/pull/13) in [froster02/SurfSense](https://github.com/froster02/SurfSense)
-2. 🎉 Merged PR [#12](https://github.com/froster02/SurfSense/pull/12) in [froster02/SurfSense](https://github.com/froster02/SurfSense)
-3. 💪 Opened PR [#12](https://github.com/froster02/SurfSense/pull/12) in [froster02/SurfSense](https://github.com/froster02/SurfSense)
-4. 🎉 Merged PR [#9](https://github.com/froster02/SurfSense/pull/9) in [froster02/SurfSense](https://github.com/froster02/SurfSense)
-5. 🎉 Merged PR [#11](https://github.com/froster02/SurfSense/pull/11) in [froster02/SurfSense](https://github.com/froster02/SurfSense)
+1. 💪 Opened PR [#18](https://github.com/froster02/SurfSense/pull/18) in [froster02/SurfSense](https://github.com/froster02/SurfSense)
+2. 💪 Opened PR [#17](https://github.com/froster02/SurfSense/pull/17) in [froster02/SurfSense](https://github.com/froster02/SurfSense)
+3. 💪 Opened PR [#16](https://github.com/froster02/SurfSense/pull/16) in [froster02/SurfSense](https://github.com/froster02/SurfSense)
+4. 💪 Opened PR [#15](https://github.com/froster02/SurfSense/pull/15) in [froster02/SurfSense](https://github.com/froster02/SurfSense)
+5. 💪 Opened PR [#14](https://github.com/froster02/SurfSense/pull/14) in [froster02/SurfSense](https://github.com/froster02/SurfSense)
 <!--END_SECTION:activity-->
 
 ---
